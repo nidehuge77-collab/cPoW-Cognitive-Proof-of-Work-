@@ -1,0 +1,1 @@
+# cPoW-Cognitive-Proof-of-Work-
